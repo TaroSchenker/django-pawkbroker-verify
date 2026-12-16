@@ -1,0 +1,13 @@
+<div class="pbv-stamp-badge" data-status="{{ result.status }}">
+  <strong class="pbv-stamp-input">{{ result.input }}</strong>
+  {% if result.readings %}
+    <ul class="pbv-stamp-readings">
+      {% for r in result.readings %}
+        <li><span class="pbv-name">{{ r.name }}</span> — <span class="pbv-detail">{{ r.detail }}</span></li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p class="pbv-empty">Unrecognized stamp format.</p>
+  {% endif %}
+  <p class="pbv-disclaimer">{{ result.disclaimer }}</p>
+</div>

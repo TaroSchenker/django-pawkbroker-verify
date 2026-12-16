@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "django-pawkbroker-verify"
+version = "1.0.0"
+description = "Reusable offline Django app with FTC jewelry stamp validators, luxury bag/watch serial decoders, US silver coin melt & caller-spot pawn LTV helpers, and zero-credit-link template tags."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = ["Django>=4.2"]
+authors = [
+  { name = "Taro Schenker", email = "contact@pawkbroker.com" }
+]
+keywords = ["django", "jewelry", "hallmark", "silver-coins", "validators", "template-tags"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Framework :: Django",
+  "Framework :: Django :: 4.2",
+  "Framework :: Django :: 5.0",
+  "Framework :: Django :: 5.1",
+  "Framework :: Django :: 5.2",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://pawkbroker.com/"
+Documentation = "https://pawkbroker.com/tools/jewelry-stamp-decoder"
+Repository = "https://github.com/TaroSchenker/django-pawkbroker-verify"
+Issues = "https://github.com/TaroSchenker/django-pawkbroker-verify/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+django_pawkbroker_verify = ["templates/django_pawkbroker_verify/*.html"]

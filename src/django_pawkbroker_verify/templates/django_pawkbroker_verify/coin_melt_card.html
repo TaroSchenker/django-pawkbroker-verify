@@ -1,0 +1,16 @@
+<section class="pbv-coin-card" data-coin-id="{{ quote.coin_id }}">
+  <h3 class="pbv-coin-title">{{ quote.label }} (x{{ quote.count|floatformat:"-2" }})</h3>
+  <dl class="pbv-coin-metrics">
+    <dt>Pure Silver</dt>
+    <dd>{{ quote.silver_grams }} g ({{ quote.silver_troy_oz }} troy oz)</dd>
+    <dt>Caller-Supplied Spot</dt>
+    <dd>${{ quote.spot_usd_per_troy_oz|floatformat:2 }} / troy oz</dd>
+    <dt>Statutory Melt Value</dt>
+    <dd>${{ quote.melt_usd|floatformat:2 }}</dd>
+    <dt>Illustrative Scrap Resale Band (70%–85%)</dt>
+    <dd>${{ quote.resale_low_usd|floatformat:2 }} – ${{ quote.resale_high_usd|floatformat:2 }}</dd>
+    <dt>Illustrative Pawn LTV Band (40%–60% of Resale)</dt>
+    <dd>${{ quote.pawn_low_usd|floatformat:2 }} – ${{ quote.pawn_high_usd|floatformat:2 }}</dd>
+  </dl>
+  <p class="pbv-disclaimer">{{ quote.disclaimer }}</p>
+</section>
